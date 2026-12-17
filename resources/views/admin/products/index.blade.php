@@ -21,11 +21,10 @@
                 </select>
                 <button class="btn btn-outline-brand">Terapkan</button>
             </form>
-
             {{-- KELAS: tombol ini akan mengarah ke route admin.products.create --}}
-            <button class="btn btn-brand" type="button" disabled title="Dibuat pada praktikum CRUD">
+            <a href="{{ route('admin.products.create') }}" class="btn btn-brand">
                 <i class="bi bi-plus-lg me-1"></i>Tambah produk
-            </button>
+            </a>
         </div>
 
         <div class="table-responsive">

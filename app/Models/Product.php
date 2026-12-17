@@ -30,6 +30,9 @@ class Product extends Model
     /**
      * Inisial nama produk (dipakai pada thumbnail), misalnya "Jaket Almamater" => "JA".
      */
+    protected $fillable = [
+    'name', 'slug', 'category', 'price', 'stock', 'description', 'is_featured',
+    ];
     protected function initials(): Attribute
     {
         return Attribute::get(
